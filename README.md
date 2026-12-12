@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="./frontend/public/logo.svg" alt="MONJED AI logo" width="120"/>
 
 # MONJED AI
 
@@ -6,47 +7,103 @@
 
 **From Risk Intelligence to Resilient Action**
 
-MONJED transforms flood, earthquake, community, and accessibility data into explainable, zone-specific actions and alerts.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2563eb?style=for-the-badge&logo=vercel)](https://monjed.vercel.app)
+[![API](https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://monjed.onrender.com/docs)
 
 </div>
 
-## Overview
+## About
 
-MONJED AI is a full-stack disaster resilience platform that connects:
+MONJED AI is a full-stack disaster resilience platform that transforms flood, earthquake, community, and accessibility information into clear, zone-specific decisions and alerts.
 
-> Risk -> Understanding -> Decision -> Communication -> Action -> Human Support
+The platform follows one core principle:
 
-The system keeps risk calculation and emergency decisions deterministic. AI is used for controlled communication and is validated against protected backend values.
+> **The system decides. AI communicates.**
 
-## Key Capabilities
-
-- Independent flood and earthquake risk assessment
-- Community disaster reports and evidence correlation
-- Deterministic, explainable decision making
-- Accessibility-aware assistance
-- Volunteer and rescue-robot workflows
-- SMS and email alert delivery
-- JWT authentication and OTP verification
-- Interactive maps and risk dashboards
+Deterministic risk engines and backend rules remain the source of truth, while controlled AI communicates validated decisions to people, volunteers, administrators, and emergency channels.
 
 ## Technology Stack
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-19-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
+
+### Backend and Data
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![PyMongo](https://img.shields.io/badge/PyMongo-47A248?logo=mongodb&logoColor=white)
+
+### AI, Communications, and Deployment
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-000000?logo=resend&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
 | Area | Technologies |
 |---|---|
 | Frontend | React 19, Vite 8, React Router, Leaflet, React Leaflet, Three.js, Tailwind CSS |
 | Backend | Python, FastAPI, Uvicorn, Pydantic |
-| Data | MongoDB, PyMongo |
-| AI and Communications | OpenAI API, Resend email, Africa's Talking SMS |
+| Database | MongoDB, PyMongo |
+| AI | OpenAI API with protected decision values and validated outputs |
+| Alerts | Africa's Talking SMS, Resend email, SMTP |
 | Authentication | JWT, OTP verification |
-| External Intelligence | GDACS, NASA POWER, USGS |
+| External Data | GDACS, NASA POWER, USGS |
+| Hardware | Arduino rescue robot transmitter and receiver |
 | Deployment | Render and Vercel |
+
+## Key Features
+
+- Independent flood and earthquake risk assessment
+- Community disaster reports and evidence correlation
+- Deterministic, explainable decision-making
+- Accessibility-aware assistance and communication
+- Volunteer registration and volunteer matching
+- SMS and email alert delivery
+- Rescue robot digital twin and command interface
+- Admin dashboard, interactive maps, and risk trends
+- JWT authentication and OTP verification
+
+## How It Works
+
+```text
+Environmental and Seismic Sources
+              |
+              v
+Flood and Earthquake Risk Engines
+              |
+              v
+Community Evidence and Situation Intelligence
+              |
+              v
+Deterministic Decision Engine
+              |
+              v
+Accessibility Context
+              |
+              v
+Validated AI Communication
+              |
+       +------+------+
+       v             v
+ Web Platform   SMS and Email
+```
 
 ## Project Structure
 
 ```text
-backend/     FastAPI application, API routers, risk services, and decision logic
+backend/     FastAPI API, routers, risk services, and decision logic
 frontend/    React and Vite web application
-AI/          AI alerts and independent risk-engine modules
+AI/          AI alert integration and independent risk-engine modules
 database/    MongoDB repositories and database initialization
 docs/        Rescue robot reports and documentation
 Hardware/    Arduino rescue robot transmitter and receiver firmware
@@ -84,8 +141,14 @@ Copy `backend/.env.example` to `backend/.env` and configure:
 - MongoDB connection and database name
 - JWT secret and authentication settings
 - OpenAI API credentials
-- SMTP email credentials
+- SMTP or Resend email credentials
 - Africa's Talking SMS credentials
 - Optional demo mode settings
 
-Use demo mode only for local development or controlled presentations. Disable demo fallbacks and use a strong JWT secret in production.
+Use demo mode only for local development or controlled demonstrations. Production deployments should disable demo fallbacks and use a strong JWT secret.
+
+## Links
+
+- [Live application](https://monjed.vercel.app)
+- [Backend API](https://monjed.onrender.com)
+- [API documentation](https://monjed.onrender.com/docs)
